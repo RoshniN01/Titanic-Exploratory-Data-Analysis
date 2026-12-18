@@ -1,4 +1,4 @@
-# PRODIGY_DS_02 - Data Cleaning and Exploratory Data Analysis (EDA)
+# Titanic - Data Cleaning and Exploratory Data Analysis (EDA)
 
 ## Objective
 
